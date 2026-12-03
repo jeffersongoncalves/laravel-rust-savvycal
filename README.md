@@ -2,6 +2,10 @@
 
 # Laravel Rust SavvyCal
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-savvycal?style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-savvycal/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-savvycal/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-savvycal/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-rust-savvycal?style=flat-square)](LICENSE.md)
+
 SavvyCal API client for [Laravel for Rust](https://laravel.com/rust). It covers:
 
 - the authenticated account;
