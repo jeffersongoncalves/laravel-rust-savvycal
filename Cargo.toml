@@ -1,5 +1,5 @@
 [package]
-name = "laravel-rust-savvycal"
+name = "jeffersongoncalves-laravel-rust-savvycal"
 version = "0.2.0"
 edition = "2024"
 rust-version = "1.99"
@@ -7,6 +7,9 @@ description = "SavvyCal API client for Laravel for Rust: scheduling links, slots
 license = "MIT"
 repository = "https://github.com/jeffersongoncalves/laravel-rust-savvycal"
 keywords = ["laravel", "savvycal", "scheduling", "calendar", "api-client"]
+
+[lib]
+name = "laravel_rust_savvycal"
 
 [dependencies]
 laravel-rust = { version = "0.2.0", default-features = false }

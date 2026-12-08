@@ -23,7 +23,7 @@ Rust port of [jeffersongoncalves/laravel-savvycal](https://github.com/jeffersong
 
 ```toml
 [dependencies]
-laravel-rust-savvycal = "0.2"
+jeffersongoncalves-laravel-rust-savvycal = "0.2"
 ```
 
 ```rust
